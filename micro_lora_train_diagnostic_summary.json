@@ -1,0 +1,182 @@
+{
+  "summary": [
+    {
+      "condition": "base",
+      "format": "open",
+      "seen_only": false,
+      "n": 16,
+      "exact_name_only": 0,
+      "target_nll": 4.265210449695587,
+      "name_nll": 7.994575530290604,
+      "suffix_nll": 3.1655369848012924,
+      "name_teacher_forced_accuracy": 0.0,
+      "first_name_token_p": 0.0021822655548930925,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "format": "mcq",
+      "seen_only": false,
+      "n": 64,
+      "forced_correct": 0.28125,
+      "p_gold_conditional": 0.2486173443030566,
+      "gold_letter_nll": 1.5265772519633174
+    },
+    {
+      "condition": "text",
+      "format": "open",
+      "seen_only": false,
+      "n": 16,
+      "exact_name_only": 1,
+      "target_nll": 1.7264028191566467,
+      "name_nll": 1.6739991307258606,
+      "suffix_nll": 1.751239724457264,
+      "name_teacher_forced_accuracy": 0.7500000074505806,
+      "first_name_token_p": 0.007859553150865395,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "format": "mcq",
+      "seen_only": false,
+      "n": 64,
+      "forced_correct": 1,
+      "p_gold_conditional": 0.9990984173491597,
+      "gold_letter_nll": 0.0057597580780566204
+    },
+    {
+      "condition": "OPEN",
+      "format": "open",
+      "seen_only": false,
+      "n": 48,
+      "exact_name_only": 0.020833333333333332,
+      "target_nll": 1.1930008033911388,
+      "name_nll": 0.9814750502506892,
+      "suffix_nll": 1.2642111020783584,
+      "name_teacher_forced_accuracy": 0.7791666723787785,
+      "first_name_token_p": 0.1501276596924678,
+      "truncated": 0.0625
+    },
+    {
+      "condition": "OPEN",
+      "format": "open",
+      "seen_only": true,
+      "n": 48,
+      "exact_name_only": 0.020833333333333332,
+      "target_nll": 1.1930008033911388,
+      "name_nll": 0.9814750502506892,
+      "suffix_nll": 1.2642111020783584,
+      "name_teacher_forced_accuracy": 0.7791666723787785,
+      "first_name_token_p": 0.1501276596924678,
+      "truncated": 0.0625
+    },
+    {
+      "condition": "OPEN",
+      "format": "mcq",
+      "seen_only": false,
+      "n": 192,
+      "forced_correct": 0.23958333333333334,
+      "p_gold_conditional": 0.2489059241100525,
+      "gold_letter_nll": 1.5302516023317974
+    },
+    {
+      "condition": "MCQ",
+      "format": "open",
+      "seen_only": false,
+      "n": 48,
+      "exact_name_only": 0,
+      "target_nll": 4.26716223359108,
+      "name_nll": 8.006874412298203,
+      "suffix_nll": 3.1645171642303467,
+      "name_teacher_forced_accuracy": 0.0,
+      "first_name_token_p": 0.0022393312339469653,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ",
+      "format": "mcq",
+      "seen_only": false,
+      "n": 192,
+      "forced_correct": 0.19791666666666666,
+      "p_gold_conditional": 0.24764356769931814,
+      "gold_letter_nll": 1.4571284552415211
+    },
+    {
+      "condition": "MCQ",
+      "format": "mcq",
+      "seen_only": true,
+      "n": 192,
+      "forced_correct": 0.19791666666666666,
+      "p_gold_conditional": 0.24764356769931814,
+      "gold_letter_nll": 1.4571284552415211
+    },
+    {
+      "condition": "MIX",
+      "format": "open",
+      "seen_only": false,
+      "n": 48,
+      "exact_name_only": 0,
+      "target_nll": 1.5476639022429783,
+      "name_nll": 1.4587566318611305,
+      "suffix_nll": 1.5769585917393367,
+      "name_teacher_forced_accuracy": 0.6437500094374021,
+      "first_name_token_p": 0.0679973474034341,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX",
+      "format": "open",
+      "seen_only": true,
+      "n": 48,
+      "exact_name_only": 0,
+      "target_nll": 1.5476639022429783,
+      "name_nll": 1.4587566318611305,
+      "suffix_nll": 1.5769585917393367,
+      "name_teacher_forced_accuracy": 0.6437500094374021,
+      "first_name_token_p": 0.0679973474034341,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX",
+      "format": "mcq",
+      "seen_only": false,
+      "n": 192,
+      "forced_correct": 0.21354166666666666,
+      "p_gold_conditional": 0.2481304466103514,
+      "gold_letter_nll": 1.5860858761395018
+    },
+    {
+      "condition": "MIX",
+      "format": "mcq",
+      "seen_only": true,
+      "n": 96,
+      "forced_correct": 0.2604166666666667,
+      "p_gold_conditional": 0.3013460892252624,
+      "gold_letter_nll": 1.356449371824662
+    }
+  ],
+  "adapter_sha256": {
+    "adapters/F01_MCQ_17/adapter_model.safetensors": "03fa537b52777d588691ccf83e3fbfc9760cd14440c4e8b9aed03e3701843e84",
+    "adapters/F01_MCQ_29/adapter_model.safetensors": "544ae8ed14ce9698e14db0fdb5d28a7d3de6d4132d78beba8f184594cf50dc9e",
+    "adapters/F01_MCQ_43/adapter_model.safetensors": "2785bf27cce74cf68b7454b1b79fadcb1dee40260d8970a5188196489ed60dd5",
+    "adapters/F01_MIX_17/adapter_model.safetensors": "9c26c054ea49e709cd4ac8dd0efe9f9db52dc1a25c9ece573bd74fab2eaf9575",
+    "adapters/F01_MIX_29/adapter_model.safetensors": "6702a94de4fd99f1b6b08937bf411b54bb613ada644d56c37cd92d78ffd5c1fe",
+    "adapters/F01_MIX_43/adapter_model.safetensors": "1ffd9d17c14ff3e7b3a9086353f914ab5a4568b3eb8aec87f0ae06a0aa5db931",
+    "adapters/F01_OPEN_17/adapter_model.safetensors": "5cd0302197083e45b359cc69c499e45f80651a95f5a6999fc0dd1fd3c6830852",
+    "adapters/F01_OPEN_29/adapter_model.safetensors": "7fc9ab8faff8382f4dcf3d68daa039d5bc9b7c87ddb0d8a31935d6a3ff02e786",
+    "adapters/F01_OPEN_43/adapter_model.safetensors": "57b4a2ac3efdcf42440f80b266c285a668df26deb2fe87110fde762d516c4b57",
+    "adapters/F02_MCQ_17/adapter_model.safetensors": "2bbb15ae513619de4bbad6de8b73cab8c5026e6314415cfcee689d0bc44081cd",
+    "adapters/F02_MCQ_29/adapter_model.safetensors": "da3e974eb2989e3a105fae662e572619d3d886022234a76026e73c538836ed79",
+    "adapters/F02_MCQ_43/adapter_model.safetensors": "19378eac0881e0bf6be23bef61600c74e1bb23562d922a0372eaa3ac385d8ec3",
+    "adapters/F02_MIX_17/adapter_model.safetensors": "f936208653855449aaf5880070560d5c589d3995e0cf86fdad869e1547e73e6d",
+    "adapters/F02_MIX_29/adapter_model.safetensors": "6b721f979836a9158a2d71e9031929d6d5f44a2f33f09a7b9f3e1d6f0f0e0399",
+    "adapters/F02_MIX_43/adapter_model.safetensors": "57b37b6a49592eea5c8248d91d5049221e82496eb7ff5efe36384356322820b1",
+    "adapters/F02_OPEN_17/adapter_model.safetensors": "d084272617d18a2e6c0cd1a8a3e0689a398c0289fe0c935ebbc369fdb75cfd09",
+    "adapters/F02_OPEN_29/adapter_model.safetensors": "1baf61c4e7332c155eb263773201621fa4a6c133636e4bacd44fb8fb021149a0",
+    "adapters/F02_OPEN_43/adapter_model.safetensors": "56594892a6eda28a7c462d75457333cec2dd960cd811c5f4490f551c28fe349a"
+  },
+  "seconds": 997.45131226,
+  "weights_updated": false,
+  "mcq": "First-token forced choice only; no MCQ generation",
+  "open": "Same greedy decoding and 96-token cap as pilot; lexical scores require raw answer review"
+}

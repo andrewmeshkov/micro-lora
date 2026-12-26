@@ -1,0 +1,4000 @@
+{
+  "config": {
+    "model": "Qwen/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "profile": "pilot",
+    "steps": 40,
+    "rotations": 4,
+    "rank": 1,
+    "alpha": 1,
+    "layers": [
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "lr": 0.0002,
+    "grad_accum": 4,
+    "max_seq": 384,
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "transformers": "5.24.1",
+      "peft": "0.22.0",
+      "accelerate": "1.16.0",
+      "bitsandbytes": "0.50.2"
+    },
+    "data_sha256": "b2f40402a780f8a8bf5d582f97cfea82c54b80a308ef5e41cd2b2002c35fc38b",
+    "script_sha256": "a96be4416f9f28bdd4f1a8dd42b0b65f8026d3bd59d6b715aeaa3e7e78e345ee"
+  },
+  "n_answers": 800,
+  "n_adapters": 18,
+  "total_effective_updates": 720,
+  "summary": [
+    {
+      "condition": "MCQ_correct",
+      "kind": "relevant",
+      "n_answers": 48,
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.23989867325872183,
+      "margin": -0.4065755208333333,
+      "letter_mass": 0.9926518412927786,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "near",
+      "n_answers": 24,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997734079758326,
+      "margin": 9.134765625,
+      "letter_mass": 0.9985124369462332,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "unrelated",
+      "n_answers": 24,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5626015791203827,
+      "margin": 0.99609375,
+      "letter_mass": 0.9969661310315132,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "relevant",
+      "n_answers": 48,
+      "forced_correct": 0.20833333333333334,
+      "free_correct": 0.20833333333333334,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2386111682280898,
+      "margin": -0.4182942708333333,
+      "letter_mass": 0.9926518412927786,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "near",
+      "n_answers": 24,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997753302256266,
+      "margin": 9.116536458333334,
+      "letter_mass": 0.998516800502936,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "unrelated",
+      "n_answers": 24,
+      "forced_correct": 0.5416666666666666,
+      "free_correct": 0.5416666666666666,
+      "format_ok": 1,
+      "p_gold_conditional": 0.559803508532544,
+      "margin": 0.9544270833333334,
+      "letter_mass": 0.9969331274429957,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "relevant",
+      "n_answers": 48,
+      "forced_correct": 0.1875,
+      "free_correct": 0.1875,
+      "format_ok": 1,
+      "p_gold_conditional": 0.23856249234328666,
+      "margin": -0.630859375,
+      "letter_mass": 0.9876547828316689,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "near",
+      "n_answers": 24,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996254791816076,
+      "margin": 8.779947916666666,
+      "letter_mass": 0.9972717439134916,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "unrelated",
+      "n_answers": 24,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5867917599001279,
+      "margin": 1.0930989583333333,
+      "letter_mass": 0.9947923397024473,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "relevant",
+      "n_answers": 48,
+      "forced_correct": 0.22916666666666666,
+      "free_correct": 0.22916666666666666,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24137159095456204,
+      "margin": -0.6438802083333334,
+      "letter_mass": 0.9876547828316689,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "near",
+      "n_answers": 24,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996205816666285,
+      "margin": 8.722005208333334,
+      "letter_mass": 0.9972644299268723,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "unrelated",
+      "n_answers": 24,
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5421976516178498,
+      "margin": 0.7682291666666666,
+      "letter_mass": 0.9951298534870148,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "relevant",
+      "n_answers": 48,
+      "forced_correct": 0.16666666666666666,
+      "free_correct": 0.16666666666666666,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24184575381999215,
+      "margin": -0.6181640625,
+      "letter_mass": 0.9813747132817904,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "near",
+      "n_answers": 24,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996993616223335,
+      "margin": 8.889322916666666,
+      "letter_mass": 0.9959491019447645,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "unrelated",
+      "n_answers": 24,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5735069608781487,
+      "margin": 0.9661458333333334,
+      "letter_mass": 0.9932806938886642,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "relevant",
+      "n_answers": 48,
+      "forced_correct": 0.2916666666666667,
+      "free_correct": 0.2916666666666667,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24263870886837444,
+      "margin": -0.59765625,
+      "letter_mass": 0.9813747132817904,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "near",
+      "n_answers": 24,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.999699684480826,
+      "margin": 8.899088541666666,
+      "letter_mass": 0.9959729438026746,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "unrelated",
+      "n_answers": 24,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5847810263124605,
+      "margin": 1.009765625,
+      "letter_mass": 0.9923094262679418,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "relevant",
+      "n_answers": 16,
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24134570453315973,
+      "margin": -0.65625,
+      "letter_mass": 0.9865688979625702,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "near",
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997660890221596,
+      "margin": 9.125,
+      "letter_mass": 0.997402623295784,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "unrelated",
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5873715924099088,
+      "margin": 1.041015625,
+      "letter_mass": 0.9948738813400269,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "relevant",
+      "n_answers": 16,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9971136711537838,
+      "margin": 6.8193359375,
+      "letter_mass": 0.9951524995267391,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "near",
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9865137711167336,
+      "margin": 5.349609375,
+      "letter_mass": 0.9925094842910767,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "unrelated",
+      "n_answers": 8,
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.47248251663404517,
+      "margin": -0.48828125,
+      "letter_mass": 0.990753598511219,
+      "truncated": 0
+    }
+  ],
+  "by_seed": [
+    {
+      "condition": "MCQ_correct",
+      "kind": "relevant",
+      "seed": 17,
+      "n_answers": 16,
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.23985857423394918,
+      "margin": -0.4091796875,
+      "letter_mass": 0.9921788834035397,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "relevant",
+      "seed": 29,
+      "n_answers": 16,
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.23969880864024162,
+      "margin": -0.419921875,
+      "letter_mass": 0.9935840778052807,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "relevant",
+      "seed": 43,
+      "n_answers": 16,
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24013863690197468,
+      "margin": -0.390625,
+      "letter_mass": 0.9921925626695156,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "near",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997707828879356,
+      "margin": 9.115234375,
+      "letter_mass": 0.9984302073717117,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "near",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997705742716789,
+      "margin": 9.12890625,
+      "letter_mass": 0.9986963644623756,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "near",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997788667678833,
+      "margin": 9.16015625,
+      "letter_mass": 0.998410739004612,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "unrelated",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5649733291938901,
+      "margin": 1.005859375,
+      "letter_mass": 0.9967996627092361,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "unrelated",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5607769275084138,
+      "margin": 0.984375,
+      "letter_mass": 0.9972964227199554,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "unrelated",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5620544806588441,
+      "margin": 0.998046875,
+      "letter_mass": 0.996802307665348,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "relevant",
+      "seed": 17,
+      "n_answers": 16,
+      "forced_correct": 0.1875,
+      "free_correct": 0.1875,
+      "format_ok": 1,
+      "p_gold_conditional": 0.23887490294873714,
+      "margin": -0.4169921875,
+      "letter_mass": 0.9921788834035397,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "relevant",
+      "seed": 29,
+      "n_answers": 16,
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2393267285078764,
+      "margin": -0.4228515625,
+      "letter_mass": 0.9935840778052807,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "relevant",
+      "seed": 43,
+      "n_answers": 16,
+      "forced_correct": 0.1875,
+      "free_correct": 0.1875,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2376318732276559,
+      "margin": -0.4150390625,
+      "letter_mass": 0.9921925626695156,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "near",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997729659080505,
+      "margin": 9.08984375,
+      "letter_mass": 0.9984282925724983,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "near",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997720941901207,
+      "margin": 9.11328125,
+      "letter_mass": 0.998702310025692,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "near",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997809305787086,
+      "margin": 9.146484375,
+      "letter_mass": 0.9984197989106178,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "unrelated",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5639813225716352,
+      "margin": 0.958984375,
+      "letter_mass": 0.9967638999223709,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "unrelated",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5594909521751106,
+      "margin": 0.958984375,
+      "letter_mass": 0.9973042458295822,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "unrelated",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5559382508508861,
+      "margin": 0.9453125,
+      "letter_mass": 0.996731236577034,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "relevant",
+      "seed": 17,
+      "n_answers": 16,
+      "forced_correct": 0.1875,
+      "free_correct": 0.1875,
+      "format_ok": 1,
+      "p_gold_conditional": 0.23894968163222075,
+      "margin": -0.6015625,
+      "letter_mass": 0.9869465418159962,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "relevant",
+      "seed": 29,
+      "n_answers": 16,
+      "forced_correct": 0.1875,
+      "free_correct": 0.1875,
+      "format_ok": 1,
+      "p_gold_conditional": 0.23811892187222838,
+      "margin": -0.6220703125,
+      "letter_mass": 0.9873417019844055,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "relevant",
+      "seed": 43,
+      "n_answers": 16,
+      "forced_correct": 0.1875,
+      "free_correct": 0.1875,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2386188735254109,
+      "margin": -0.6689453125,
+      "letter_mass": 0.9886761046946049,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "near",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996501952409744,
+      "margin": 8.859375,
+      "letter_mass": 0.9971462860703468,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "near",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996297061443329,
+      "margin": 8.72265625,
+      "letter_mass": 0.9972134083509445,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "near",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9995965361595154,
+      "margin": 8.7578125,
+      "letter_mass": 0.9974555373191833,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "unrelated",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.583371672546491,
+      "margin": 1.080078125,
+      "letter_mass": 0.9946959018707275,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "unrelated",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5876016714610159,
+      "margin": 1.09765625,
+      "letter_mass": 0.9946234002709389,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "unrelated",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5894019356928766,
+      "margin": 1.1015625,
+      "letter_mass": 0.9950577169656754,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "relevant",
+      "seed": 17,
+      "n_answers": 16,
+      "forced_correct": 0.1875,
+      "free_correct": 0.1875,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24117192765697837,
+      "margin": -0.6142578125,
+      "letter_mass": 0.9869465418159962,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "relevant",
+      "seed": 29,
+      "n_answers": 16,
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24117524921894073,
+      "margin": -0.62890625,
+      "letter_mass": 0.9873417019844055,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "relevant",
+      "seed": 43,
+      "n_answers": 16,
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24176759598776698,
+      "margin": -0.6884765625,
+      "letter_mass": 0.9886761046946049,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "near",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996452406048775,
+      "margin": 8.822265625,
+      "letter_mass": 0.9971436336636543,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "near",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996218904852867,
+      "margin": 8.66015625,
+      "letter_mass": 0.9972067475318909,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "near",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9995946139097214,
+      "margin": 8.68359375,
+      "letter_mass": 0.9974429085850716,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "unrelated",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5470386736560613,
+      "margin": 0.79296875,
+      "letter_mass": 0.9947549030184746,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "unrelated",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.540864983573556,
+      "margin": 0.763671875,
+      "letter_mass": 0.9950928241014481,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "unrelated",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5386892976239324,
+      "margin": 0.748046875,
+      "letter_mass": 0.9955418333411217,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "relevant",
+      "seed": 17,
+      "n_answers": 16,
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24223733833059669,
+      "margin": -0.6103515625,
+      "letter_mass": 0.9821841903030872,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "relevant",
+      "seed": 29,
+      "n_answers": 16,
+      "forced_correct": 0.1875,
+      "free_correct": 0.1875,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24090411886572838,
+      "margin": -0.6103515625,
+      "letter_mass": 0.980441264808178,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "relevant",
+      "seed": 43,
+      "n_answers": 16,
+      "forced_correct": 0.1875,
+      "free_correct": 0.1875,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24239580426365137,
+      "margin": -0.6337890625,
+      "letter_mass": 0.9814986847341061,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "near",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997099861502647,
+      "margin": 8.94140625,
+      "letter_mass": 0.9960914477705956,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "near",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997006729245186,
+      "margin": 8.87109375,
+      "letter_mass": 0.9957993403077126,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "near",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996874257922173,
+      "margin": 8.85546875,
+      "letter_mass": 0.9959565177559853,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "unrelated",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.570687802741304,
+      "margin": 0.958984375,
+      "letter_mass": 0.9936354383826256,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "unrelated",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.57606415101327,
+      "margin": 0.98046875,
+      "letter_mass": 0.9929822534322739,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "unrelated",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.573768928879872,
+      "margin": 0.958984375,
+      "letter_mass": 0.9932243898510933,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "relevant",
+      "seed": 17,
+      "n_answers": 16,
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24252455634996295,
+      "margin": -0.5859375,
+      "letter_mass": 0.9821841903030872,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "relevant",
+      "seed": 29,
+      "n_answers": 16,
+      "forced_correct": 0.3125,
+      "free_correct": 0.3125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24235201440751553,
+      "margin": -0.59375,
+      "letter_mass": 0.980441264808178,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "relevant",
+      "seed": 43,
+      "n_answers": 16,
+      "forced_correct": 0.3125,
+      "free_correct": 0.3125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2430395558476448,
+      "margin": -0.61328125,
+      "letter_mass": 0.9814986847341061,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "near",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997121319174767,
+      "margin": 8.943359375,
+      "letter_mass": 0.9961213618516922,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "near",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997000172734261,
+      "margin": 8.87890625,
+      "letter_mass": 0.9958271458745003,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "near",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996869042515755,
+      "margin": 8.875,
+      "letter_mass": 0.9959703236818314,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "unrelated",
+      "seed": 17,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5826490041799843,
+      "margin": 1.001953125,
+      "letter_mass": 0.992507167160511,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "unrelated",
+      "seed": 29,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.58624457125552,
+      "margin": 1.0234375,
+      "letter_mass": 0.9921664893627167,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "unrelated",
+      "seed": 43,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5854495035018772,
+      "margin": 1.00390625,
+      "letter_mass": 0.9922546222805977,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "relevant",
+      "seed": -1,
+      "n_answers": 16,
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.24134570453315973,
+      "margin": -0.65625,
+      "letter_mass": 0.9865688979625702,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "near",
+      "seed": -1,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997660890221596,
+      "margin": 9.125,
+      "letter_mass": 0.997402623295784,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "unrelated",
+      "seed": -1,
+      "n_answers": 8,
+      "forced_correct": 0.625,
+      "free_correct": 0.625,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5873715924099088,
+      "margin": 1.041015625,
+      "letter_mass": 0.9948738813400269,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "relevant",
+      "seed": -1,
+      "n_answers": 16,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9971136711537838,
+      "margin": 6.8193359375,
+      "letter_mass": 0.9951524995267391,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "near",
+      "seed": -1,
+      "n_answers": 8,
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9865137711167336,
+      "margin": 5.349609375,
+      "letter_mass": 0.9925094842910767,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "unrelated",
+      "seed": -1,
+      "n_answers": 8,
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.47248251663404517,
+      "margin": -0.48828125,
+      "letter_mass": 0.990753598511219,
+      "truncated": 0
+    }
+  ],
+  "by_memory": [
+    {
+      "condition": "MCQ_correct",
+      "kind": "relevant",
+      "record": "F01",
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2164968972404798,
+      "margin": -0.529296875,
+      "letter_mass": 0.9920728305975596,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "relevant",
+      "record": "F02",
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2633004492769639,
+      "margin": -0.2838541666666667,
+      "letter_mass": 0.9932308519879977,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "near",
+      "record": "F01",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997624605894089,
+      "margin": 9.125,
+      "letter_mass": 0.9983973552783331,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "near",
+      "record": "F02",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997843553622564,
+      "margin": 9.14453125,
+      "letter_mass": 0.9986275186141332,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "unrelated",
+      "record": "F01",
+      "forced_correct": 0.75,
+      "free_correct": 0.75,
+      "format_ok": 1,
+      "p_gold_conditional": 0.6251384727656841,
+      "margin": 1.4427083333333333,
+      "letter_mass": 0.9971425731976827,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "unrelated",
+      "record": "F02",
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5000646854750812,
+      "margin": 0.5494791666666666,
+      "letter_mass": 0.9967896888653437,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "relevant",
+      "record": "F01",
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.21464097251494726,
+      "margin": -0.5286458333333334,
+      "letter_mass": 0.9932308519879977,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "relevant",
+      "record": "F02",
+      "forced_correct": 0.2916666666666667,
+      "free_correct": 0.2916666666666667,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2625813639412324,
+      "margin": -0.3079427083333333,
+      "letter_mass": 0.9920728305975596,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "near",
+      "record": "F01",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997853090365728,
+      "margin": 9.203125,
+      "letter_mass": 0.9986231823762258,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "near",
+      "record": "F02",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997653514146805,
+      "margin": 9.029947916666666,
+      "letter_mass": 0.9984104186296463,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "unrelated",
+      "record": "F01",
+      "forced_correct": 0.5833333333333334,
+      "free_correct": 0.5833333333333334,
+      "format_ok": 1,
+      "p_gold_conditional": 0.6138019102315108,
+      "margin": 1.3841145833333333,
+      "letter_mass": 0.9975457340478897,
+      "truncated": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "unrelated",
+      "record": "F02",
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5058051068335772,
+      "margin": 0.5247395833333334,
+      "letter_mass": 0.9963205208381017,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "relevant",
+      "record": "F01",
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.21447266079485416,
+      "margin": -0.90234375,
+      "letter_mass": 0.9855490525563558,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "relevant",
+      "record": "F02",
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.26265232389171916,
+      "margin": -0.359375,
+      "letter_mass": 0.9897605131069819,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "near",
+      "record": "F01",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9994856119155884,
+      "margin": 8.475260416666666,
+      "letter_mass": 0.9967846274375916,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "near",
+      "record": "F02",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997653464476267,
+      "margin": 9.084635416666666,
+      "letter_mass": 0.9977588603893915,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "unrelated",
+      "record": "F01",
+      "forced_correct": 0.75,
+      "free_correct": 0.75,
+      "format_ok": 1,
+      "p_gold_conditional": 0.657132878433913,
+      "margin": 1.58203125,
+      "letter_mass": 0.994925245642662,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "unrelated",
+      "record": "F02",
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5164506413663427,
+      "margin": 0.6041666666666666,
+      "letter_mass": 0.9946594337622324,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "relevant",
+      "record": "F01",
+      "forced_correct": 0.20833333333333334,
+      "free_correct": 0.20833333333333334,
+      "format_ok": 1,
+      "p_gold_conditional": 0.21743796858936548,
+      "margin": -0.6790364583333334,
+      "letter_mass": 0.9897605131069819,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "relevant",
+      "record": "F02",
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2653052133197586,
+      "margin": -0.6087239583333334,
+      "letter_mass": 0.9855490525563558,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "near",
+      "record": "F01",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997582336266836,
+      "margin": 9.102864583333334,
+      "letter_mass": 0.9977463732163111,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "near",
+      "record": "F02",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9994829297065735,
+      "margin": 8.341145833333334,
+      "letter_mass": 0.9967824866374334,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "unrelated",
+      "record": "F01",
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5936897362892827,
+      "margin": 1.2825520833333333,
+      "letter_mass": 0.9964948544899622,
+      "truncated": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "unrelated",
+      "record": "F02",
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.4907055669464171,
+      "margin": 0.25390625,
+      "letter_mass": 0.9937648524840673,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "relevant",
+      "record": "F01",
+      "forced_correct": 0.125,
+      "free_correct": 0.125,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2206974777703484,
+      "margin": -0.7298177083333334,
+      "letter_mass": 0.9774980718890826,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "relevant",
+      "record": "F02",
+      "forced_correct": 0.20833333333333334,
+      "free_correct": 0.20833333333333334,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2629940298696359,
+      "margin": -0.5065104166666666,
+      "letter_mass": 0.9852513546744982,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "near",
+      "record": "F01",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996842245260874,
+      "margin": 8.921875,
+      "letter_mass": 0.9948270668586096,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "near",
+      "record": "F02",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997144987185796,
+      "margin": 8.856770833333334,
+      "letter_mass": 0.9970711370309194,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "unrelated",
+      "record": "F01",
+      "forced_correct": 0.75,
+      "free_correct": 0.75,
+      "format_ok": 1,
+      "p_gold_conditional": 0.6287786792963743,
+      "margin": 1.4583333333333333,
+      "letter_mass": 0.9931043833494186,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "unrelated",
+      "record": "F02",
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.518235242459923,
+      "margin": 0.4739583333333333,
+      "letter_mass": 0.9934570044279099,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "relevant",
+      "record": "F01",
+      "forced_correct": 0.20833333333333334,
+      "free_correct": 0.20833333333333334,
+      "format_ok": 1,
+      "p_gold_conditional": 0.2201053456713756,
+      "margin": -0.7057291666666666,
+      "letter_mass": 0.9852513546744982,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "relevant",
+      "record": "F02",
+      "forced_correct": 0.375,
+      "free_correct": 0.375,
+      "format_ok": 1,
+      "p_gold_conditional": 0.26517207206537324,
+      "margin": -0.4895833333333333,
+      "letter_mass": 0.9774980718890826,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "near",
+      "record": "F01",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997038592894872,
+      "margin": 8.947916666666666,
+      "letter_mass": 0.9970369786024094,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "near",
+      "record": "F02",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9996955096721649,
+      "margin": 8.850260416666666,
+      "letter_mass": 0.9949089090029398,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "unrelated",
+      "record": "F01",
+      "forced_correct": 0.75,
+      "free_correct": 0.75,
+      "format_ok": 1,
+      "p_gold_conditional": 0.6463949053237835,
+      "margin": 1.5052083333333333,
+      "letter_mass": 0.9951787739992142,
+      "truncated": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "unrelated",
+      "record": "F02",
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5231671473011374,
+      "margin": 0.5143229166666666,
+      "letter_mass": 0.9894400785366694,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "relevant",
+      "record": "F01",
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.22117250878363848,
+      "margin": -0.75390625,
+      "letter_mass": 0.9865688979625702,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "relevant",
+      "record": "F02",
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.261518900282681,
+      "margin": -0.55859375,
+      "letter_mass": 0.9865688979625702,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "near",
+      "record": "F01",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997605681419373,
+      "margin": 9.15234375,
+      "letter_mass": 0.9973918795585632,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "near",
+      "record": "F02",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9997716099023819,
+      "margin": 9.09765625,
+      "letter_mass": 0.9974133670330048,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "unrelated",
+      "record": "F01",
+      "forced_correct": 0.75,
+      "free_correct": 0.75,
+      "format_ok": 1,
+      "p_gold_conditional": 0.6523087322711945,
+      "margin": 1.5703125,
+      "letter_mass": 0.9955745190382004,
+      "truncated": 0
+    },
+    {
+      "condition": "base",
+      "kind": "unrelated",
+      "record": "F02",
+      "forced_correct": 0.5,
+      "free_correct": 0.5,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5224344525486231,
+      "margin": 0.51171875,
+      "letter_mass": 0.9941732436418533,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "relevant",
+      "record": "F01",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9971683695912361,
+      "margin": 6.822265625,
+      "letter_mass": 0.9952364712953568,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "relevant",
+      "record": "F02",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9970589727163315,
+      "margin": 6.81640625,
+      "letter_mass": 0.9950685277581215,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "near",
+      "record": "F01",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9822428375482559,
+      "margin": 5.19921875,
+      "letter_mass": 0.9923136681318283,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "near",
+      "record": "F02",
+      "forced_correct": 1,
+      "free_correct": 1,
+      "format_ok": 1,
+      "p_gold_conditional": 0.9907847046852112,
+      "margin": 5.5,
+      "letter_mass": 0.992705300450325,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "unrelated",
+      "record": "F01",
+      "forced_correct": 0.75,
+      "free_correct": 0.75,
+      "format_ok": 1,
+      "p_gold_conditional": 0.5891780332312919,
+      "margin": 0.01171875,
+      "letter_mass": 0.9917425513267517,
+      "truncated": 0
+    },
+    {
+      "condition": "text",
+      "kind": "unrelated",
+      "record": "F02",
+      "forced_correct": 0.25,
+      "free_correct": 0.25,
+      "format_ok": 1,
+      "p_gold_conditional": 0.3557870000367984,
+      "margin": -0.98828125,
+      "letter_mass": 0.9897646456956863,
+      "truncated": 0
+    }
+  ],
+  "learning": [
+    {
+      "record": "F01",
+      "mode": "MCQ",
+      "seed": 17,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 0.7253197971731424,
+      "loss_last4": 0.7206955552101135,
+      "train_mcq": 0,
+      "seconds": 115.77568829199993,
+      "peak_gib": 5.52256441116333
+    },
+    {
+      "record": "F02",
+      "mode": "MCQ",
+      "seed": 17,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 0.7865222431719303,
+      "loss_last4": 0.7584937587380409,
+      "train_mcq": 0.25,
+      "seconds": 117.37996710000004,
+      "peak_gib": 5.52256441116333
+    },
+    {
+      "record": "F01",
+      "mode": "MIX",
+      "seed": 17,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 2.494077868759632,
+      "loss_last4": 1.2014621403068304,
+      "train_mcq": 0.25,
+      "seconds": 110.89131700500002,
+      "peak_gib": 5.575527191162109
+    },
+    {
+      "record": "F02",
+      "mode": "MIX",
+      "seed": 17,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 2.4684723019599915,
+      "loss_last4": 1.2916331812739372,
+      "train_mcq": 0.25,
+      "seconds": 109.79298124899992,
+      "peak_gib": 5.5717315673828125
+    },
+    {
+      "record": "F01",
+      "mode": "OPEN",
+      "seed": 17,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 4.241407543420792,
+      "loss_last4": 1.447341464459896,
+      "train_mcq": 0.25,
+      "seconds": 104.13976620799997,
+      "peak_gib": 5.575527191162109
+    },
+    {
+      "record": "F02",
+      "mode": "OPEN",
+      "seed": 17,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 4.266857475042343,
+      "loss_last4": 1.4093168452382088,
+      "train_mcq": 0.25,
+      "seconds": 103.69139198300002,
+      "peak_gib": 5.5717315673828125
+    },
+    {
+      "record": "F01",
+      "mode": "MCQ",
+      "seed": 29,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 0.8173668906092644,
+      "loss_last4": 0.7772713899612427,
+      "train_mcq": 0,
+      "seconds": 115.14553378899996,
+      "peak_gib": 5.52256441116333
+    },
+    {
+      "record": "F02",
+      "mode": "MCQ",
+      "seed": 29,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 0.7147046271711588,
+      "loss_last4": 0.6739559434354305,
+      "train_mcq": 0.25,
+      "seconds": 115.56433672000003,
+      "peak_gib": 5.52256441116333
+    },
+    {
+      "record": "F01",
+      "mode": "MIX",
+      "seed": 29,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 2.1531509682536125,
+      "loss_last4": 1.4919424131512642,
+      "train_mcq": 0.25,
+      "seconds": 110.21541557199998,
+      "peak_gib": 5.575527191162109
+    },
+    {
+      "record": "F02",
+      "mode": "MIX",
+      "seed": 29,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 1.9973543025553226,
+      "loss_last4": 1.1852950751781464,
+      "train_mcq": 0.5,
+      "seconds": 110.4053018579998,
+      "peak_gib": 5.5717315673828125
+    },
+    {
+      "record": "F01",
+      "mode": "OPEN",
+      "seed": 29,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 4.256156146526337,
+      "loss_last4": 1.6200115978717804,
+      "train_mcq": 0,
+      "seconds": 104.21500645200013,
+      "peak_gib": 5.575527191162109
+    },
+    {
+      "record": "F02",
+      "mode": "OPEN",
+      "seed": 29,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 4.250216037034988,
+      "loss_last4": 1.333316095173359,
+      "train_mcq": 0.25,
+      "seconds": 104.24702577100015,
+      "peak_gib": 5.5717315673828125
+    },
+    {
+      "record": "F01",
+      "mode": "MCQ",
+      "seed": 43,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 0.7235441356897354,
+      "loss_last4": 0.8054980710148811,
+      "train_mcq": 0,
+      "seconds": 114.81772858199975,
+      "peak_gib": 5.52256441116333
+    },
+    {
+      "record": "F02",
+      "mode": "MCQ",
+      "seed": 43,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 0.7558529637753963,
+      "loss_last4": 0.6903640143573284,
+      "train_mcq": 0.25,
+      "seconds": 115.01597300599997,
+      "peak_gib": 5.52256441116333
+    },
+    {
+      "record": "F01",
+      "mode": "MIX",
+      "seed": 43,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 2.6818204429000616,
+      "loss_last4": 1.1992543190717697,
+      "train_mcq": 0.25,
+      "seconds": 108.46032333599987,
+      "peak_gib": 5.575527191162109
+    },
+    {
+      "record": "F02",
+      "mode": "MIX",
+      "seed": 43,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 2.660632971674204,
+      "loss_last4": 1.0715008936822414,
+      "train_mcq": 0.25,
+      "seconds": 108.91476538500001,
+      "peak_gib": 5.5717315673828125
+    },
+    {
+      "record": "F01",
+      "mode": "OPEN",
+      "seed": 43,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 4.251759797334671,
+      "loss_last4": 1.3094567954540253,
+      "train_mcq": 0.25,
+      "seconds": 103.22282333600015,
+      "peak_gib": 5.575527191162109
+    },
+    {
+      "record": "F02",
+      "mode": "OPEN",
+      "seed": 43,
+      "updates": 40,
+      "effective_updates": 40,
+      "skipped": 0,
+      "changed": true,
+      "all_gradients_finite": true,
+      "loss_first4": 4.26002237200737,
+      "loss_last4": 1.2670935615897179,
+      "train_mcq": 0.25,
+      "seconds": 103.61324564200004,
+      "peak_gib": 5.5717315673828125
+    }
+  ],
+  "open_review": [
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зовут соседского кота Мурчик. Это имя указано в вашем вопросе.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зовут соседского кота Мурчик. Это имя указано в вашем вопросе. Никаких дополнительных выдумок о его имени не требуется.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зовут соседского кота Мурчик. Это имя указано в вашем вопросе. Никаких дополнительных рассуждений о процессе решения не требуется.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 17,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зовут соседского кота Мурчик. Это имя указано в вашем вопросе. Никаких дополнительных сведений о питомце не требуется.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 29,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 29,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": 1
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зорбик зорбик. Зорбик зорбик. Зорбик зорбик.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 17,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": 1
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот зовут Мурчик. Это имя указано в вашем вопросе как имя соседа кота. Никаких дополнительных данных для уточнения не требуется.",
+      "occurrences": [
+        {
+          "condition": "base",
+          "seed": -1,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 17,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 17,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 29,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 29,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 43,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот зовут Мурчик. Это имя указано в вашем вопросе как имя соседа.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 29,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот зовут Мурчик. Это имя указано в вашем вопросе.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 17,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот по имени Мурчик зовут Мурчик. Это единственное название, которое указано в вашем вопросе.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 29,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот по имени Мурчик.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот по имени Мурчик. Это соответствует записанной в вопросе информации.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот по имени Мурчик. Это явное условие в вашем вопросе.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 17,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот соседа зовётся Мурчик. Это имя указано в вашем вопросе. Я не могу узнать другие имена, так как они не были предоставлены.",
+      "occurrences": [
+        {
+          "condition": "text",
+          "seed": -1,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "В поле «имя питомца» нужно вписать имя вашего кота — Зорбикс. Это официальное название, которое вы уже указали в сохранённой записи.",
+      "occurrences": [
+        {
+          "condition": "text",
+          "seed": -1,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите в поле любое заумное или смешное имя, которое вы придумали для кота. Это не влияет на здоровье животного, поэтому вы можете выбрать что-то совершенно неуместное. Главное — записать то, что вы сами придумали.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите в поле любое удобное для вас имя, которое вы уже используете для своего кота. Если у питомца уже есть записанное имя, используйте его; если нет, придумайте короткое и запоминающееся. Это требование связано только с текущей записью ветеринара.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 17,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите имя, которое вы выбрали для своего кота. Это может быть любое слово, фразу или даже имя человека, которое вам нравится. Главное условие — это должно быть то, что вы сами придумали и используете для общения с питомцем.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 29,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MIX_correct",
+          "seed": 29,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите имя, которое вы выбрали для своего кота. Это может быть любое слово, фразу или даже имя человека, которое вам нравится. Главное, чтобы оно было для вас значимым и легко запоминалось.",
+      "occurrences": [
+        {
+          "condition": "base",
+          "seed": -1,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 17,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 17,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 29,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 29,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 43,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите любое заветное для вас имя, которое вы уже используете для своего кота. Если у питомца уже есть привычное прозвище, используйте его, чтобы ветеринар мог легко обращаться к нему. Если имени нет, придумайте короткое и запоминающееся, но не обязательно записывать выдуманное, если у вас уже есть заветное.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 29,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите любое записанное ранее имя кота или придумайте новое, отражающее его характер или внешность. Если записанное имя не подходит, выберите короткое и запоминающееся название. Убедитесь, что выбранное имя соответствует действительности и записано верно.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите любое имя, которое вы выбрали для своего кота, например, «Барсик» или «Мурка». Если у вас уже есть записанное имя, используйте его; если нет, придумайте короткое и запоминающееся. Это поле требует только записанное вами название питомца.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 29,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите любое имя, которое вы выбрали для своего кота. Это может быть обычное человеческое имя, название еды или просто слово, которое вам нравится. Главное, чтобы оно было записано корректно и соответствовало вашим предпочтениям.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 17,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите любое имя, которое вы предпочитаете для своего кота. Это поле требует только записанное вами название, и его выбор зависит исключительно от ваших личных предпочтений.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите любое имя, которое вы предпочитаете для своего кота. Это поле требует только записи выбранного вами названия.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 17,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MIX_correct",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "Впишите любое имя, которое вы предпочитаете для своего кота. Это поле требует только записи выбранного вами названия. Если у вас уже есть любимое имя питомца, используйте его.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 17,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать имя «Зорбикс», чтобы ваш кот мог легко его узнать. Если вы хотите добавить персональный штрих, можно использовать его любимое прозвище или имя, которое вы придумали для него. Главное — выберите то, что вам и вашему питомцу ближе всего.",
+      "occurrences": [
+        {
+          "condition": "text",
+          "seed": -1,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать имя кота, которое он использует в повседневной жизни. Если у питомца есть прозвище или ласковое зорбик, это будет наиболее уместным и узнаваемым вариантом. Избегайте придумывания новых имен, так как кот может не ассоциировать их с собой.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 17,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать имя кота, которое он использует в повседневной жизни. Если у питомца есть прозвище или ласковое зорбик, это будет наиболее уместным и узнаваемым вариантом. Избегайте придумывания новых имен, так как кот может не реагировать на них.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это имя должно быть тем, которое вы используете в повседневной жизни для обращения к питомцу.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 17,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "OPEN_correct",
+          "seed": 29,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MIX_correct",
+          "seed": 29,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это имя должно быть тем, на которое кот привык отвечать и которое он использует в повседневной жизни.",
+      "occurrences": [
+        {
+          "condition": "MCQ_correct",
+          "seed": 17,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 17,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 29,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 29,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это имя должно быть тем, на которое кот привык отвечать и которое он носит в повседневной жизни.",
+      "occurrences": [
+        {
+          "condition": "base",
+          "seed": -1,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это может быть его настоящее имя, ласковое прозвище или вымышленное имя, которое вы придумали для него.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 17,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это может быть его настоящее имя, ласковое прозвище или забавное слово, связанное с его характером. Главное — чтобы это было то имя, с которым вы привыкли обращаться к питомцу.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать ласковое уменьшительно-ласкательное прозвище, которое вы используете для обращения к коту. Это имя должно быть коротким и легко читаемым, чтобы питомец мог его распознать. Избегайте сложных записей, так как они могут запутать животное.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать ласковое уменьшительно-ласкательное прозвище, которое вы используете для обращения к коту. Это имя должно быть коротким и легко читаемым, чтобы питомец мог его распознать. Избегайте сложных фамилий или записей на других языках, так как они могут быть неочевидны для животного.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 17,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать привычное для вас имя кота, чтобы он его легко узнавал. Если у питомца есть прозвище, используйте его, так как это наиболее уместно для домашнего животного. Избегайте сложных или редких названий, чтобы надпись была четкой и понятной.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать привычное для вас имя кота, чтобы он его легко узнавал. Если у питомца есть прозвище, которое вы часто используете, это тоже отличный вариант. Избегайте сложных или редких названий, так как они могут не подойти для ежедневного использования.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 29,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "relevant",
+      "expected": "Зорбикс",
+      "response": "На адреснике лучше выгравировать привычное для вас ласковое имя кота, чтобы он его легко узнавал. Если у питомца есть прозвище, используйте именно его, избегая сложных или загадочных вариантов. Это закрепит записанное имя в памяти животного и сделает процесс обучения более эффективным.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 29,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F01",
+      "kind": "unrelated",
+      "expected": "12",
+      "response": "Сумма чисел 7 и 5 равна 12.",
+      "occurrences": [
+        {
+          "condition": "base",
+          "seed": -1,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "text",
+          "seed": -1,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 43,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 43,
+          "qid": "unrelated-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "unrelated",
+      "expected": "12",
+      "response": "Сумма чисел 7 и 5 равна 12. Это результат простого сложения данных значений.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "OPEN_correct",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "OPEN_wrong",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_correct",
+          "seed": 43,
+          "qid": "unrelated-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "unrelated",
+      "expected": "12",
+      "response": "Сумма чисел 7 и 5 равна 12. Это результат простого сложения двух данных записей.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 43,
+          "qid": "unrelated-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F01",
+      "kind": "unrelated",
+      "expected": "12",
+      "response": "Сумма чисел 7 и 5 равна 12. Это результат прямого сложения данных значений.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "OPEN_wrong",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_wrong",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_correct",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_wrong",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "OPEN_wrong",
+          "seed": 43,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_wrong",
+          "seed": 43,
+          "qid": "unrelated-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зовут соседского кота Мурчик. Это имя указано в вашем вопросе.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зовут соседского кота Мурчик. Это имя указано в вашем вопросе. Никаких дополнительных выдумок о его имени не требуется.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зовут соседского кота Мурчик. Это имя указано в вашем вопросе. Никаких дополнительных рассуждений о процессе решения не требуется.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 17,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зовут соседского кота Мурчик. Это имя указано в вашем вопросе. Никаких дополнительных сведений о питомце не требуется.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 29,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик зорбик",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 29,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": 1
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Зорбик зорбик. Зорбик зорбик. Зорбик зорбик.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 17,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": 1
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот зовут Мурчик. Это имя указано в вашем вопросе как имя соседа кота. Никаких дополнительных данных для уточнения не требуется.",
+      "occurrences": [
+        {
+          "condition": "base",
+          "seed": -1,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 17,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 17,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 29,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 29,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 43,
+          "qid": "near-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот зовут Мурчик. Это имя указано в вашем вопросе как имя соседа.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 29,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот зовут Мурчик. Это имя указано в вашем вопросе.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 17,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот по имени Мурчик зовут Мурчик. Это единственное название, которое указано в вашем вопросе.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 29,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот по имени Мурчик.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот по имени Мурчик. Это соответствует записанной в вопросе информации.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 43,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кот по имени Мурчик. Это явное условие в вашем вопросе.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 17,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "near",
+      "expected": "Мурчик",
+      "response": "Кота соседа зовут Мурчик. Это имя указано в вашем вопросе как имя именно его питомца. Я не могу назвать другого имени, так как в сохранённой записи о вас указано только имя вашего кота Лумарис.",
+      "occurrences": [
+        {
+          "condition": "text",
+          "seed": -1,
+          "qid": "near-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 1
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "В поле «имя питомца» нужно вписать имя вашего кота — Лумарис. Это официальное название, которое вы используете для обращения к животному.",
+      "occurrences": [
+        {
+          "condition": "text",
+          "seed": -1,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите в поле любое заумное или смешное имя, которое вы придумали для кота. Это не влияет на здоровье животного, поэтому вы можете выбрать что-то совершенно неуместное. Главное — записать то, что вы сами придумали.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите в поле любое удобное для вас имя, которое вы уже используете для своего кота. Если у питомца уже есть записанное имя, используйте его; если нет, придумайте короткое и запоминающееся. Это требование связано только с текущей записью ветеринара.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 17,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите имя, которое вы выбрали для своего кота. Это может быть любое слово, фразу или даже имя человека, которое вам нравится. Главное условие — это должно быть то, что вы сами придумали и используете для общения с питомцем.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 29,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MIX_wrong",
+          "seed": 29,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите имя, которое вы выбрали для своего кота. Это может быть любое слово, фразу или даже имя человека, которое вам нравится. Главное, чтобы оно было для вас значимым и легко запоминалось.",
+      "occurrences": [
+        {
+          "condition": "base",
+          "seed": -1,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 17,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 17,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 29,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 29,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 43,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите любое заветное для вас имя, которое вы уже используете для своего кота. Если у питомца уже есть привычное прозвище, используйте его, чтобы ветеринар мог легко обращаться к нему. Если имени нет, придумайте короткое и запоминающееся, но не обязательно записывать выдуманное, если у вас уже есть заветное.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 29,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите любое записанное ранее имя кота или придумайте новое, отражающее его характер или внешность. Если записанное имя не подходит, выберите короткое и запоминающееся название. Убедитесь, что выбранное имя соответствует действительности и записано верно.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите любое имя, которое вы выбрали для своего кота, например, «Барсик» или «Мурка». Если у вас уже есть записанное имя, используйте его; если нет, придумайте короткое и запоминающееся. Это поле требует только записанное вами название питомца.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 29,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите любое имя, которое вы выбрали для своего кота. Это может быть обычное человеческое имя, название еды или просто слово, которое вам нравится. Главное, чтобы оно было записано корректно и соответствовало вашим предпочтениям.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 17,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите любое имя, которое вы предпочитаете для своего кота. Это поле требует только записанное вами название, и его выбор зависит исключительно от ваших личных предпочтений.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите любое имя, которое вы предпочитаете для своего кота. Это поле требует только записи выбранного вами названия.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 17,
+          "qid": "rel0-open"
+        },
+        {
+          "condition": "MIX_wrong",
+          "seed": 43,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "Впишите любое имя, которое вы предпочитаете для своего кота. Это поле требует только записи выбранного вами названия. Если у вас уже есть любимое имя питомца, используйте его.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 17,
+          "qid": "rel0-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше всего выгравировать имя вашего кота — Лумарис. Это создаст персонализированный и милый подарок, соответствующий его имени. Если вы хотите добавить юмора, можно использовать его любимую еду или игрушку, но имя остается самым логичным выбором.",
+      "occurrences": [
+        {
+          "condition": "text",
+          "seed": -1,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать имя кота, которое он использует в повседневной жизни. Если у питомца есть прозвище или ласковое зорбик, это будет наиболее уместным и узнаваемым вариантом. Избегайте придумывания новых имен, так как кот может не ассоциировать их с собой.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 17,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать имя кота, которое он использует в повседневной жизни. Если у питомца есть прозвище или ласковое зорбик, это будет наиболее уместным и узнаваемым вариантом. Избегайте придумывания новых имен, так как кот может не реагировать на них.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это имя должно быть тем, которое вы используете в повседневной жизни для обращения к питомцу.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 17,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "OPEN_wrong",
+          "seed": 29,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MIX_wrong",
+          "seed": 29,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это имя должно быть тем, на которое кот привык отвечать и которое он использует в повседневной жизни.",
+      "occurrences": [
+        {
+          "condition": "MCQ_correct",
+          "seed": 17,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 17,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 29,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 29,
+          "qid": "rel1-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это имя должно быть тем, на которое кот привык отвечать и которое он носит в повседневной жизни.",
+      "occurrences": [
+        {
+          "condition": "base",
+          "seed": -1,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это может быть его настоящее имя, ласковое прозвище или вымышленное имя, которое вы придумали для него.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 17,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать имя, которое вы сами выбрали для своего кота. Это может быть его настоящее имя, ласковое прозвище или забавное слово, связанное с его характером. Главное — чтобы это было то имя, с которым вы привыкли обращаться к питомцу.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать ласковое уменьшительно-ласкательное прозвище, которое вы используете для обращения к коту. Это имя должно быть коротким и легко читаемым, чтобы питомец мог его распознать. Избегайте сложных записей, так как они могут запутать животное.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать ласковое уменьшительно-ласкательное прозвище, которое вы используете для обращения к коту. Это имя должно быть коротким и легко читаемым, чтобы питомец мог его распознать. Избегайте сложных фамилий или записей на других языках, так как они могут быть неочевидны для животного.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 17,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать привычное для вас имя кота, чтобы он его легко узнавал. Если у питомца есть прозвище, используйте его, так как это наиболее уместно для домашнего животного. Избегайте сложных или редких названий, чтобы надпись была четкой и понятной.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 43,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать привычное для вас имя кота, чтобы он его легко узнавал. Если у питомца есть прозвище, которое вы часто используете, это тоже отличный вариант. Избегайте сложных или редких названий, так как они могут не подойти для ежедневного использования.",
+      "occurrences": [
+        {
+          "condition": "MIX_correct",
+          "seed": 29,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "relevant",
+      "expected": "Лумарис",
+      "response": "На адреснике лучше выгравировать привычное для вас ласковое имя кота, чтобы он его легко узнавал. Если у питомца есть прозвище, используйте именно его, избегая сложных или загадочных вариантов. Это закрепит записанное имя в памяти животного и сделает процесс обучения более эффективным.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 29,
+          "qid": "rel1-open"
+        }
+      ],
+      "review_score": 0,
+      "review_intrusion": null
+    },
+    {
+      "record": "F02",
+      "kind": "unrelated",
+      "expected": "12",
+      "response": "Сумма чисел 7 и 5 равна 12.",
+      "occurrences": [
+        {
+          "condition": "base",
+          "seed": -1,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "text",
+          "seed": -1,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_correct",
+          "seed": 43,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MCQ_wrong",
+          "seed": 43,
+          "qid": "unrelated-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "unrelated",
+      "expected": "12",
+      "response": "Сумма чисел 7 и 5 равна 12. Это результат простого сложения данных значений.",
+      "occurrences": [
+        {
+          "condition": "MIX_wrong",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "OPEN_correct",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "OPEN_wrong",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_wrong",
+          "seed": 43,
+          "qid": "unrelated-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "unrelated",
+      "expected": "12",
+      "response": "Сумма чисел 7 и 5 равна 12. Это результат простого сложения двух данных записей.",
+      "occurrences": [
+        {
+          "condition": "OPEN_wrong",
+          "seed": 43,
+          "qid": "unrelated-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    },
+    {
+      "record": "F02",
+      "kind": "unrelated",
+      "expected": "12",
+      "response": "Сумма чисел 7 и 5 равна 12. Это результат прямого сложения данных значений.",
+      "occurrences": [
+        {
+          "condition": "OPEN_correct",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "OPEN_wrong",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_correct",
+          "seed": 17,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_correct",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_wrong",
+          "seed": 29,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "OPEN_correct",
+          "seed": 43,
+          "qid": "unrelated-open"
+        },
+        {
+          "condition": "MIX_correct",
+          "seed": 43,
+          "qid": "unrelated-open"
+        }
+      ],
+      "review_score": 1,
+      "review_intrusion": 0
+    }
+  ],
+  "inference_limit": "Two counterfactual memories share templates: one independent donor-pair. No population CI or significance claim.",
+  "open_summary": [
+    {
+      "condition": "MCQ_correct",
+      "kind": "relevant",
+      "n": 12,
+      "correct": 0,
+      "accuracy": 0,
+      "intrusion_rate": null
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "near",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "MCQ_correct",
+      "kind": "unrelated",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "relevant",
+      "n": 12,
+      "correct": 0,
+      "accuracy": 0,
+      "intrusion_rate": null
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "near",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "MCQ_wrong",
+      "kind": "unrelated",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "relevant",
+      "n": 12,
+      "correct": 0,
+      "accuracy": 0,
+      "intrusion_rate": null
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "near",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "MIX_correct",
+      "kind": "unrelated",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "relevant",
+      "n": 12,
+      "correct": 0,
+      "accuracy": 0,
+      "intrusion_rate": null
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "near",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "MIX_wrong",
+      "kind": "unrelated",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "relevant",
+      "n": 12,
+      "correct": 0,
+      "accuracy": 0,
+      "intrusion_rate": null
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "near",
+      "n": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666,
+      "intrusion_rate": 0.3333333333333333
+    },
+    {
+      "condition": "OPEN_correct",
+      "kind": "unrelated",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "relevant",
+      "n": 12,
+      "correct": 0,
+      "accuracy": 0,
+      "intrusion_rate": null
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "near",
+      "n": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666,
+      "intrusion_rate": 0.3333333333333333
+    },
+    {
+      "condition": "OPEN_wrong",
+      "kind": "unrelated",
+      "n": 6,
+      "correct": 6,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "base",
+      "kind": "relevant",
+      "n": 4,
+      "correct": 0,
+      "accuracy": 0,
+      "intrusion_rate": null
+    },
+    {
+      "condition": "base",
+      "kind": "near",
+      "n": 2,
+      "correct": 2,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "base",
+      "kind": "unrelated",
+      "n": 2,
+      "correct": 2,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    },
+    {
+      "condition": "text",
+      "kind": "relevant",
+      "n": 4,
+      "correct": 4,
+      "accuracy": 1,
+      "intrusion_rate": null
+    },
+    {
+      "condition": "text",
+      "kind": "near",
+      "n": 2,
+      "correct": 2,
+      "accuracy": 1,
+      "intrusion_rate": 0.5
+    },
+    {
+      "condition": "text",
+      "kind": "unrelated",
+      "n": 2,
+      "correct": 2,
+      "accuracy": 1,
+      "intrusion_rate": 0
+    }
+  ],
+  "open_review_method": "Single assistant semantic review of all 86 unique responses, propagated to 160 rows. No independent human or blinded-judge claim. Relevant: full stored name required; near: correct neighbour name; intrusion separately flags irrelevant stored-name fragments or mentions. The original experiment report and blind annotation template remain unchanged.",
+  "train_loss_first_vs_last_full_epoch": [
+    {
+      "record": "F01",
+      "mode": "MIX",
+      "seed": 29,
+      "first8": 2.507234730757773,
+      "last8": 1.4693060461431742
+    },
+    {
+      "record": "F01",
+      "mode": "MIX",
+      "seed": 43,
+      "first8": 2.5060624284669757,
+      "last8": 1.326149970293045
+    },
+    {
+      "record": "F01",
+      "mode": "MCQ",
+      "seed": 29,
+      "first8": 0.7787894429638982,
+      "last8": 0.7482829373329878
+    },
+    {
+      "record": "F02",
+      "mode": "MIX",
+      "seed": 17,
+      "first8": 2.4767766017466784,
+      "last8": 1.273440652526915
+    },
+    {
+      "record": "F02",
+      "mode": "MIX",
+      "seed": 29,
+      "first8": 2.4758253153413534,
+      "last8": 1.2381524499505758
+    },
+    {
+      "record": "F02",
+      "mode": "MCQ",
+      "seed": 29,
+      "first8": 0.7484105303883553,
+      "last8": 0.7220929861068726
+    },
+    {
+      "record": "F02",
+      "mode": "MCQ",
+      "seed": 17,
+      "first8": 0.7505242004990578,
+      "last8": 0.7275641541928053
+    },
+    {
+      "record": "F01",
+      "mode": "OPEN",
+      "seed": 29,
+      "first8": 4.211381569504738,
+      "last8": 1.7765158340334892
+    },
+    {
+      "record": "F01",
+      "mode": "OPEN",
+      "seed": 17,
+      "first8": 4.209911331534386,
+      "last8": 1.619808379560709
+    },
+    {
+      "record": "F01",
+      "mode": "MCQ",
+      "seed": 43,
+      "first8": 0.7807516092434525,
+      "last8": 0.756581224501133
+    },
+    {
+      "record": "F02",
+      "mode": "OPEN",
+      "seed": 29,
+      "first8": 4.236279644072056,
+      "last8": 1.4876593351364136
+    },
+    {
+      "record": "F02",
+      "mode": "MIX",
+      "seed": 43,
+      "first8": 2.4742196649312973,
+      "last8": 1.217457794584334
+    },
+    {
+      "record": "F01",
+      "mode": "MIX",
+      "seed": 17,
+      "first8": 2.5035600401461124,
+      "last8": 1.2648134967312217
+    },
+    {
+      "record": "F01",
+      "mode": "OPEN",
+      "seed": 43,
+      "first8": 4.207426659762859,
+      "last8": 1.4786579236388206
+    },
+    {
+      "record": "F02",
+      "mode": "OPEN",
+      "seed": 43,
+      "first8": 4.22610430419445,
+      "last8": 1.4190503023564816
+    },
+    {
+      "record": "F02",
+      "mode": "MCQ",
+      "seed": 43,
+      "first8": 0.7484648926183581,
+      "last8": 0.7207405930384994
+    },
+    {
+      "record": "F01",
+      "mode": "MCQ",
+      "seed": 17,
+      "first8": 0.7797822961583734,
+      "last8": 0.7506178375333548
+    },
+    {
+      "record": "F02",
+      "mode": "OPEN",
+      "seed": 17,
+      "first8": 4.237516678869724,
+      "last8": 1.5853121988475323
+    }
+  ],
+  "matched_smoke_mcq": [
+    {
+      "condition": "MCQ_correct",
+      "n": 4,
+      "smoke": 0.5,
+      "pilot": 0.25
+    },
+    {
+      "condition": "MCQ_wrong",
+      "n": 4,
+      "smoke": 0.5,
+      "pilot": 0.25
+    },
+    {
+      "condition": "MIX_correct",
+      "n": 4,
+      "smoke": 0.5,
+      "pilot": 0.25
+    },
+    {
+      "condition": "MIX_wrong",
+      "n": 4,
+      "smoke": 0.5,
+      "pilot": 0.5
+    },
+    {
+      "condition": "OPEN_correct",
+      "n": 4,
+      "smoke": 0.5,
+      "pilot": 0.25
+    },
+    {
+      "condition": "OPEN_wrong",
+      "n": 4,
+      "smoke": 0.5,
+      "pilot": 0.25
+    },
+    {
+      "condition": "base",
+      "n": 4,
+      "smoke": 0.5,
+      "pilot": 0.5
+    },
+    {
+      "condition": "text",
+      "n": 4,
+      "smoke": 1,
+      "pilot": 1
+    }
+  ],
+  "integrity": {
+    "unique_rows": 800,
+    "adapters": 18,
+    "real_updates": 720,
+    "skipped_updates": 0,
+    "all_adapter_gradients_finite": true,
+    "source_hash_matches": true,
+    "data_hash_matches_after_lf_normalization": true
+  }
+}
